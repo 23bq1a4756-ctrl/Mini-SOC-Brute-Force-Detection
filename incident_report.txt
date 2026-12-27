@@ -1,0 +1,22 @@
+MINI SOC - INCIDENT REPORT
+Investigation based on simulated logs
+
+
+========================================
+SECURITY INCIDENT
+========================================
+Severity: HIGH
+Source IP: 192.168.1.15
+Failed Attempts: 5
+Affected Accounts: admin
+First Seen: 2026-12-27 10:01:02
+Last Seen: 2026-12-27 10:01:25
+Detection: Repeated failed login attempts
+Status: Requires analyst investigation
+========================================
+
+Recommended Actions:
+1. Review authentication logs.
+2. Verify whether the activity is legitimate.
+3. Review affected accounts.
+4. Follow organizational incident response policy.
